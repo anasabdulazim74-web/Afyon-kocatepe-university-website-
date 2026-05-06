@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afyon Kocatepe Üniversitesi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Script.js">
+
+</head>
+<body>
+    <header>
+        <div class="top-navbar">
+            <div class="container">
+                <div class="navbar-left">
+                    <a href="/" class="home-icon"><i class="fas fa-home"></i></a>
+                    <a href="bilgi@aku.edu.tr">E-POSTA</a>
+                    <a href="444 03 03">TELEFON REHBERİ</a>
+                    <a href="/quick-access">HIZLI ERİŞİM</a>
+                    <a href="/radio">RADYO</a>
+                    <a href="/contact">İLETİŞİM</a>
+                    <a href="/kvkk">KVKK</a>
+                    <a href="/faq">SSS</a>
+                </div>
+                <div class="navbar-right">
+                    <div class="language-selector">
+                        <a href="?lang=tr" class="lang-item active">TR</a>
+                        <a href="?lang=en" class="lang-item">EN</a>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/AKURESMIHESAP/?locale=tr_TR" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/kocatepeuniv/status/1872171540978294806" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/ResmiHesapAKU/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/c/AfyonKocatepe%C3%9CniversitesiBYH%C4%B0M" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="search-icon">
+                        <a href="#" id="search-toggle"><i class="fas fa-search"></i></a>
+                        <div class="search-dropdown">
+                            <form action="/search" method="get">
+                                <input type="text" placeholder="Arama..." name="q">
+                                <button type="submit"><i class="fas fa-search"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="university-info">
+                    <div class="logo">
+                        <img src="images/aku.png" alt="Afyon Kocatepe Üniversitesi Logo">
+                    </div>
+                    <div class="title">
+                        <h1 class="university-name">AFYON KOCATEPE ÜNİVERSİTESİ</h1>
+                        <p class="university-motto">Bilim, Teknoloji ve İnovasyonda Öncü</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+      
+        <div class="mobile-menu-container">
+          
+            <button class="menu-toggle" id="menu-toggle" aria-label="Ana menüyü aç">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+       
+            <div class="overlay" id="menu-overlay"></div>
+            <nav class="main-nav" id="main-nav">
+                <div class="mobile-menu-header">
+                    <div class="menu-logo">
+                        <img src="images/aku.png" alt="Afyon Kocatepe Üniversitesi Logo" class="menu-logo-img">
+                    </div>
+                    <button class="close-menu" id="close-menu" aria-label="Menüyü kapat">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Üniversitemiz <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Tarihçe</a></li>
+                            <li><a href="#">Misyon & Vizyon</a></li>
+                            <li><a href="#">Temel Değerlerimiz</a></li>
+                            <li><a href="#">AKÜ Marşı</a></li>
+                            <li><a href="#">Logomuz</a></li>
+                            <li><a href="#">Yönetim</a></li>
+                            <li><a href="#">Etkinlik Alanlarımız</a></li>
+                            <li><a href="#">Kampüsler</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Akademik <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-column">
+                                    <h3>Fakülteler</h3>
+                                    <ul>
+                                      
+                                        <li><a href="">Mühendislik Fakültesi</a></li>
+                                        <li><a href="bilgisayar/index.html">Bilgisayar mühendisliği</a></li>
+                                        <li><a href="https://iibf.aku.edu.tr/">İktisadi ve İdari Bilimler</a></li>
+                                        <li><a href="https://fef.aku.edu.tr/">Fen Edebiyat Fakültesi</a></li>
+                                        <li><a href="#">Tüm Fakülteler</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h3>Enstitüler</h3>
+                                    <ul>
+                                        <li><a href="#">Fen Bilimleri Enstitüsü</a></li>
+                                        <li><a href="#">Sosyal Bilimler Enstitüsü</a></li>
+                                        <li><a href="#">Sağlık Bilimleri Enstitüsü</a></li>
+                                        <li><a href="#">Eğitim Bilimleri Enstitüsü</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h3>Yüksekokullar</h3>
+                                    <ul>
+                                        <li><a href="#">Yabancı Diller Yüksekokulu</a></li>
+                                        <li><a href="#">Beden Eğitimi ve Spor</a></li>
+                                        <li><a href="#">Devlet Konservatuvarı</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Araştırma <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Araştırma Merkezleri</a></li>
+                            <li><a href="#">Laboratuvarlar</a></li>
+                            <li><a href="#">Yayınlar</a></li>
+                            <li><a href="#">Projeler</a></li>
+                            <li><a href="#">Kütüphane</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Öğrenci <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Aday Öğrenci</a></li>
+                            <li><a href="#">Öğrenci İşleri</a></li>
+                            <li><a href="#">Öğrenci Toplulukları</a></li>
+                            <li><a href="#">Uluslararası Öğrenciler</a></li>
+                            <li><a href="#">Kariyer Merkezi</a></li>
+                            <li><a href="#">Burslar</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Kampüs Yaşamı</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="video-slider">
+
+        <div class="video-wrapper">
+            <video id="hero-video" autoplay muted loop>
+                <source src="images/AFYON KOCATEPE ÜNİVERSİTESİ TANITIM FİLMİ.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div> 
+    
+    <section class="news-events">
+        <div class="container">
+            <div class="section-flex">
+                <div class="news-section">
+                    <h2 class="section-title">Duyurular <a href="#" class="view-all">Tümünü Gör <i class="fas fa-arrow-right"></i></a></h2>
+                    <div class="news-cards">
+                        <div class="news-card">
+                            <div class="news-date">
+                                <span class="day">10</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="news-content">
+                                <h3>Yeni Kayıt Dönemi Başladı</h3>
+                                <p>2025-2026 akademik yılı kayıtları için başvurular açıldı. Son başvuru tarihi 20 Nisan 2025.</p>
+                                <a href="#" class="read-more">Devamını Oku</a>
+                            </div>
+                        </div>
+                        <div class="news-card">
+                            <div class="news-date">
+                                <span class="day">05</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="news-content">
+                                <h3>Mezuniyet Töreni Programı</h3>
+                                <p>2025 mezuniyet töreni programı açıklandı. Tören 15 Haziran'da merkez kampüste gerçekleşecek.</p>
+                                <a href="#" class="read-more">Devamını Oku</a>
+                            </div>
+                        </div>
+                        <div class="news-card">
+                            <div class="news-date">
+                                <span class="day">01</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="news-content">
+                                <h3>Akademik Seminer Takvimi</h3>
+                                <p>Mart-Haziran 2025 dönemi akademik seminer ve konferans programı yayınlandı.</p>
+                                <a href="#" class="read-more">Devamını Oku</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="events-section">
+                    <h2 class="section-title">Etkinlikler <a href="#" class="view-all">Tümünü Gör <i class="fas fa-arrow-right"></i></a></h2>
+                    <div class="events-list">
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Bilim ve Teknoloji Konferansı</h3>
+                                <div class="event-meta">
+                                    <span><i class="fas fa-clock"></i> 10:00 - 16:00</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Ana Konferans Salonu</span>
+                                </div>
+                                <a href="#" class="event-link">Detaylar <i class="fas fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">20</span>
+                                <span class="month">MAR</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Kariyer Günleri</h3>
+                                <div class="event-meta">
+                                    <span><i class="fas fa-clock"></i> 09:00 - 17:00</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Merkez Kampüs</span>
+                                </div>
+                                <a href="#" class="event-link">Detaylar <i class="fas fa-chevron-right"></i></a>
+                            </div>
+         
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        
+    
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <i class="fas fa-user-graduate"></i>
+                        <div class="stat-number">34,000+</div>
+                        <div class="stat-label">Öğrenci</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <div class="stat-number">1,200+</div>
+                        <div class="stat-label">Akademik Personel</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-school"></i>
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Fakülte</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-globe-americas"></i>
+                        <div class="stat-number">120+</div>
+                        <div class="stat-label">Uluslararası Ortaklık</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section class="research-highlight">
+            <div class="container">
+                <div class="section-flex reverse">
+                    <div class="research-content">
+                        <h2 class="section-title">Araştırma ve Geliştirme</h2>
+                        <p class="lead">Üniversitemiz, bilimsel araştırmalarla toplumsal sorunlara çözümler üretmeyi hedeflemektedir.</p>
+                        <p>Yenilikçi bakış açısıyla yürütülen araştırma faaliyetlerimiz, ulusal ve uluslararası düzeyde projelerle desteklenmektedir. Teknoloji transfer ofisimiz ve araştırma merkezlerimiz ile sanayi işbirliklerini geliştiriyor, akademik bilgiyi toplumsal faydaya dönüştürüyoruz.</p>
+                        <div class="research-features">
+                            <div class="feature-item">
+                                <i class="fas fa-microscope"></i>
+                                <span>Araştırma Merkezleri</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-flask"></i>
+                                <span>Laboratuvarlar</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Sanayi İşbirlikleri</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary">Projelerimiz</a>
+                    </div>
+                    <div class="research-image">
+                        
+                        <img src="images/istockphoto-1140779528-612x612.jpg" alt="Araştırma Laboratuvarı">
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    
+        
+    
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Geleceğinizi AKÜ'de Şekillendirin</h2>
+                    <p>Öğrenci adaylarımız için başvuru süreci başladı. Hayallerinize bir adım daha yaklaşın.</p>
+                    <div class="cta-buttons">
+                        <a href="https://aku.edu.tr/adaybilgi/lisans.html" class="btn btn-white">Programları Keşfedin</a>
+                        <a href="https://ogrenci.aku.edu.tr/online-basvuru-islemleri/" class="btn btn-primary">Başvuru Yap</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-flex">
+                    <div class="newsletter-content">
+                        <h3>Gelişmelerden Haberdar Olun</h3>
+                        <p>E-bültenimize abone olarak üniversitemizdeki son gelişmelerden haberdar olabilirsiniz.</p>
+                    </div>
+                    <div class="newsletter-form">
+                        <form action="/subscribe" method="post">
+                            <input type="email" placeholder="E-posta adresiniz" required>
+                            <button type="submit" class="btn btn-white">Abone Ol</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <footer>
+            <div class="footer-top">
+                <div class="container">
+                    <div class="footer-grid">
+                        <div class="footer-about">
+                            <img src="images/5yiltamakreditasyon.png" alt="AKÜ Logo" class="footer-logo">
+                            <p>Afyon Kocatepe Üniversitesi, eğitim, araştırma ve toplumsal hizmet alanlarında uluslararası standartlarda çalışmalar yürüten öncü bir devlet üniversitesidir.</p>
+                            <div class="footer-social">
+                                <a href="https://www.facebook.com/AKURESMIHESAP/?locale=tr_TR" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://x.com/kocatepeuniv/status/1872171540978294806" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.instagram.com/ResmiHesapAKU/?locale=demo%2Bslot%2Bpg%E3%80%90GB77.CC%E3%80%91.mhoj&hl=en" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/c/AfyonKocatepe%C3%9CniversitesiBYH%C4%B0M" class="social-icon"><i class="fab fa-youtube"></i></a>
+                                <a href="https://www.linkedin.com/school/afyon-kocatepe-university/posts/?feedView=all" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div class="footer-links">
+                            <h4>Bağlantılar</h4>
+                            <ul>
+                                <li><a href="#">Ana Sayfa</a></li>
+                                <li><a href="#">Üniversitemiz</a></li>
+                                <li><a href="#">Akademik</a></li>
+                                <li><a href="#">Araştırma</a></li>
+                                <li><a href="#">Öğrenci</a></li>
+                                <li><a href="#">Etkinlikler</a></li>
+                                <li><a href="#">İletişim</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-links">
+                            <h4>Hızlı Erişim</h4>
+                            <ul>
+                                <li><a href="https://obs.aku.edu.tr/">Öğrenci Bilgi Sistemi</a></li>
+                                <li><a href="https://ogrenci.aku.edu.tr/2024-2025/">Akademik Takvim</a></li>
+                                <li><a href="https://kutuphane.aku.edu.tr/">Kütüphane</a></li>
+                                <li><a href="https://yapiisleri.aku.edu.tr/2016/02/09/ahmet-necdet-sezer-kampusu/">Kampüs Haritası</a></li>
+                                <li><a href="https://usrpostakayit.aku.edu.tr">E-posta</a></li>
+                                <li><a href="https://kvkk.aku.edu.tr/">KVKK</a></li>
+                                <li><a href="https://skultur.aku.edu.tr/2022/09/15/yemek-listesi/">Yemekhane</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-contact">
+                            <h4>İletişim</h4>
+                            <address>
+                                <p>
+                                    <p><i class="fas fa-map-marker-alt"></i> Afyon Kocatepe Üniversitesi, ANS Kampüsü, 03200 Afyonkarahisar</p>
+                            <p><i class="fas fa-phone"></i> 444 03 03</p>
+                            <p><i class="fas fa-envelope"></i> bilgi@aku.edu.tr</p>
+                        </address>
+                        <div class="campus-map">
+                            <img src="images/ans-son-onaylanmıştır.jpg" alt="Kampüs Haritası">
+                            <a href="#" class="btn btn-sm">Büyük Harita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-flex">
+                    <p>&copy; 2025 Afyon Kocatepe Üniversitesi. Tüm hakları saklıdır.</p>
+                    <ul class="footer-legal">
+                        <li><a href="#">Gizlilik Politikası</a></li>
+                        <li><a href="#">Kullanım Koşulları</a></li>
+                        <li><a href="#">Site Haritası</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Yukarı çık">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <div class="accessibility-toggle" id="accessibilityToggle">
+        <i class="fas fa-universal-access"></i>
+    </div>
+    <div class="accessibility-menu" id="accessibilityMenu">
+        <h3>Erişilebilirlik Seçenekleri</h3>
+        <ul>
+            <li><button id="increaseText"><i class="fas fa-plus"></i> Yazı Boyutu Artır</button></li>
+            <li><button id="decreaseText"><i class="fas fa-minus"></i> Yazı Boyutu Azalt</button></li>
+            <li><button id="resetText"><i class="fas fa-sync"></i> Yazı Boyutunu Sıfırla</button></li>
+            <li><button id="highContrast"><i class="fas fa-adjust"></i> Yüksek Kontrast</button></li>
+            <li><button id="dyslexiaFont"><i class="fas fa-font"></i> Disleksi Dostu Yazı Tipi</button></li>
+        </ul>
+        <button id="closeAccessibility" class="close-btn"><i class="fas fa-times"></i> Kapat</button>
+    </div>
+
+    <!-- Cookie banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="container">
+            <div class="cookie-content">
+                <p>Bu web sitesi en iyi deneyimi sağlamak için çerezleri kullanmaktadır. <a href="#">Çerez Politikamız</a> hakkında daha fazla bilgi edinin.</p>
+                <div class="cookie-buttons">
+                    <button id="acceptCookies" class="btn btn-primary">Kabul Et</button>
+                    <button id="cookieSettings" class="btn btn-outline">Çerez Ayarları</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Virtual assistant -->
+    <div class="virtual-assistant" id="virtualAssistant">
+        <div class="assistant-toggle">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+        <div class="assistant-chat">
+            <div class="assistant-header">
+                <h3>AKÜ Asistan</h3>
+                <button class="close-assistant"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages">
+                <div class="message assistant">
+                    <div class="message-content">
+                        <p>Merhaba! AKÜ Sanal Asistanı olarak size nasıl yardımcı olabilirim?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Mesajınızı yazın...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
